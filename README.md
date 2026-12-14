@@ -35,6 +35,20 @@ The project aims to analyze product listings, pricing patterns, discounts, custo
 - `screenshots/` – Dashboard and project visuals
 - `reference_docs/` – Supporting project documents
 
+## Dashboard Preview
+
+### Overview
+![Overview Dashboard](screenshots/overview.png)
+
+### Categories Analysis
+![Categories Dashboard](screenshots/categories.png)
+
+### Products Analysis
+![Products Dashboard](screenshots/products.png)
+
+### Sellers Analysis
+![Sellers Dashboard](screenshots/sellers.png)
+
 ## Key Analysis Areas
 
 1. Product listing analysis
@@ -46,6 +60,7 @@ The project aims to analyze product listings, pricing patterns, discounts, custo
 7. Data quality assessment
 
 ## Project Status
+
 
 Currently in progress. SQL analysis, database design, Power BI assets, and Streamlit dashboard development are being completed incrementally.
 

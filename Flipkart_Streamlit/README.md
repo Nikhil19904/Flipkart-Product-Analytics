@@ -1,67 +1,73 @@
-# Flipkart Product Analytics & Business Intelligence Dashboard
+# Flipkart Product Analytics
+
+An end-to-end e-commerce data analytics project focused on exploring Flipkart product data using Python, Pandas, MySQL, SQL, Power BI, and Streamlit.
 
 ## Project Overview
-An end-to-end data analytics and business intelligence project using Flipkart product data. The project transforms raw e-commerce data into meaningful business insights through Python, Pandas, MySQL, SQL, Streamlit, and Power BI.
 
-## Tools & Technologies
-- Python
-- Pandas and NumPy
-- MySQL
-- SQL
-- Streamlit
-- Plotly
-- Power BI (planned)
+The project aims to analyze product listings, pricing patterns, discounts, customer ratings, brands, and category distribution to generate meaningful business insights.
 
-## Project Workflow
-1. Data collection and exploration
-2. Data cleaning and preprocessing using Python and Pandas
-3. MySQL database design and table creation
-4. SQL business analysis
-5. Interactive Streamlit dashboard development
-6. Power BI dashboard development (planned)
+## Project Objectives
 
-## Streamlit Dashboard Features
-- MySQL database connectivity
-- Interactive category and brand filters
-- Product rating and discounted price filters
-- KPI cards
-- Overview, Categories, Products, and Sellers tabs
-- Interactive charts using Plotly
-- Product search
-- CSV data export
-- Reset all filters
+- Clean and preprocess 20,000+ product records using Python and Pandas.
+- Design and manage a relational database using MySQL 8.0.
+- Perform SQL-based business analysis using aggregate functions, JOINs, subqueries, GROUP BY, and HAVING.
+- Develop interactive dashboards and data visualizations.
+- Identify product pricing, discount, rating, brand, and category trends.
 
-## Database
-Database name: `flipkart_analytics`
+## Technology Stack
 
-Main tables and views:
-- `flipkart_products`
-- `category_catalog`
-- `seller_performance`
-- `seller_summary`
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Matplotlib, Seaborn, Power BI, Streamlit
+- **Database:** MySQL 8.0
+- **Tools:** Jupyter Notebook, MySQL Workbench, VS Code, Git, GitHub
 
-## Installation
+## Project Structure
 
-Clone or download this project and navigate to its folder.
+- `data/` – Raw and processed datasets
+- `notebooks/` – Data cleaning and exploratory analysis
+- `src/` – Reusable Python scripts
+- `sql/` – Database scripts and business analysis queries
+- `database/` – Database design and ER diagrams
+- `streamlit_app/` – Interactive dashboard application
+- `powerbi/` – Power BI project files
+- `reports/` – Business analysis reports and insights
+- `screenshots/` – Dashboard and project visuals
+- `reference_docs/` – Supporting project documents
 
-Install dependencies:
+## Dashboard Preview
 
-```bash
-pip install -r requirements.txt
-```
+### Overview
+![Overview Dashboard](screenshots/overview.png)
 
-Run the dashboard:
+### Categories Analysis
+![Categories Dashboard](screenshots/categories.png)
 
-```bash
-streamlit run app.py
-```
+### Products Analysis
+![Products Dashboard](screenshots/products.png)
+
+### Sellers Analysis
+![Sellers Dashboard](screenshots/sellers.png)
+
+## Key Analysis Areas
+
+1. Product listing analysis
+2. Category and subcategory distribution
+3. Brand-wise product analysis
+4. Retail and discounted price analysis
+5. Discount percentage analysis
+6. Customer rating analysis
+7. Data quality assessment
 
 ## Project Status
-- Python data cleaning: Completed
-- MySQL database design: Completed
-- SQL business analysis: Completed
-- Streamlit dashboard: Completed
-- Power BI dashboard: Planned
 
-## Objective
-To demonstrate practical data analytics skills, SQL querying, database management, interactive dashboard development, and business intelligence reporting using e-commerce data.
+
+Currently in progress. SQL analysis, database design, Power BI assets, and Streamlit dashboard development are being completed incrementally.
+
+## Author
+
+**Nikhil Suryavanshi**
+
+- GitHub: [Nikhil19904](https://github.com/Nikhil19904)
+- LinkedIn: Add your LinkedIn profile URL
+- Email: nikhilchohan2004@gmail.com

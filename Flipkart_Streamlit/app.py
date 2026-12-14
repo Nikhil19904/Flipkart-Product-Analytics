@@ -30,183 +30,64 @@ GREEN = "#34D399"
 st.markdown(
     f"""
     <style>
-    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
-
-    html, body, [class*="css"] {{
-        font-family: 'DM Sans', sans-serif;
-    }}
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root {{ color-scheme: dark; }}
+    html, body, [class*="css"] {{ font-family: 'DM Sans', sans-serif; }}
     .stApp {{
-        background:
-            radial-gradient(circle at 12% 0%, rgba(56,189,248,.10), transparent 28%),
-            radial-gradient(circle at 90% 8%, rgba(167,139,250,.10), transparent 26%),
-            {BG};
-        color: {TEXT};
+        background: radial-gradient(ellipse at 8% 0%, rgba(14,165,233,.17), transparent 32%),
+                    radial-gradient(ellipse at 92% 4%, rgba(139,92,246,.16), transparent 30%),
+                    linear-gradient(135deg, #080F1D 0%, #0B1424 52%, #0A1020 100%);
+        color: #F8FAFC;
     }}
-    [data-testid="stHeader"] {{
-        background: rgba(11,17,32,.78);
-    }}
-    [data-testid="stSidebar"] {{
-        background: linear-gradient(180deg, #101A2B 0%, #0D1626 100%);
-        border-right: 1px solid {BORDER};
-    }}
-    [data-testid="stSidebar"] > div:first-child {{
-        padding-top: 1.2rem;
-    }}
-    .block-container {{
-        max-width: 1500px;
-        padding-top: 2rem;
-        padding-bottom: 3rem;
-    }}
-    h1, h2, h3 {{
-        color: {TEXT} !important;
-        letter-spacing: -0.035em;
-    }}
-    p, label, .stCaption {{
-        color: {MUTED};
-    }}
+    [data-testid="stHeader"] {{ background: rgba(8,15,29,.72); backdrop-filter: blur(16px); }}
+    [data-testid="stSidebar"] {{ background: linear-gradient(180deg,#101B2D 0%,#0B1424 100%); border-right: 1px solid rgba(148,163,184,.13); }}
+    [data-testid="stSidebar"] > div:first-child {{ padding-top: 1.1rem; }}
+    .block-container {{ max-width: 1540px; padding-top: 1.35rem; padding-bottom: 3rem; }}
+    h1,h2,h3,h4 {{ color:#F8FAFC !important; letter-spacing:-.035em; font-family:'Manrope',sans-serif; }}
+    p,label,.stCaption {{ color:#9AAAC0; }}
     [data-testid="stMetric"] {{
-        background: linear-gradient(145deg, {PANEL_2}, {PANEL});
-        border: 1px solid {BORDER};
-        border-radius: 18px;
-        padding: 19px 20px;
-        box-shadow: 0 12px 30px rgba(0,0,0,.12);
-        min-height: 116px;
+        background: linear-gradient(145deg,rgba(27,43,68,.94),rgba(16,29,49,.94));
+        border:1px solid rgba(125,211,252,.15); border-radius:19px; padding:19px 20px;
+        box-shadow:0 16px 36px rgba(0,0,0,.18); min-height:120px; transition:transform .2s ease,border-color .2s ease;
     }}
-    [data-testid="stMetricLabel"] {{
-        color: {MUTED} !important;
-        font-size: .83rem;
-        font-weight: 600;
+    [data-testid="stMetric"]:hover {{ transform:translateY(-3px); border-color:rgba(56,189,248,.48); }}
+    [data-testid="stMetricLabel"] {{ color:#9AAAC0 !important; font-size:.82rem; font-weight:700; }}
+    [data-testid="stMetricValue"] {{ color:#F8FAFC !important; font-size:1.8rem; font-weight:800; font-family:'Manrope',sans-serif; }}
+    [data-testid="stMetricDelta"] {{ font-size:.76rem; }}
+    div[data-testid="stTabs"] {{ background:rgba(15,27,45,.7); border:1px solid rgba(148,163,184,.13); border-radius:15px; padding:7px 9px 0; }}
+    div[data-testid="stTabs"] button {{ color:#9AAAC0; font-weight:700; border-radius:10px 10px 0 0; padding:.75rem 1rem; }}
+    div[data-testid="stTabs"] button[aria-selected="true"] {{ color:#67D5FF; border-bottom-color:#38BDF8; }}
+    div[data-testid="stButton"] > button, div[data-testid="stDownloadButton"] > button {{
+        border-radius:12px; border:1px solid rgba(56,189,248,.32);
+        background:linear-gradient(115deg,#0284C7 0%,#4F46E5 100%); color:white;
+        font-weight:800; min-height:2.75rem; box-shadow:0 8px 20px rgba(2,132,199,.16); transition:all .2s ease;
     }}
-    [data-testid="stMetricValue"] {{
-        color: {TEXT} !important;
-        font-size: 1.75rem;
-        font-weight: 800;
-    }}
-    [data-testid="stMetricDelta"] {{
-        font-size: .78rem;
-    }}
-    div[data-testid="stTabs"] button {{
-        color: {MUTED};
-        font-weight: 700;
-        border-radius: 10px 10px 0 0;
-        padding: .7rem 1rem;
-    }}
-    div[data-testid="stTabs"] button[aria-selected="true"] {{
-        color: {BLUE};
-        border-bottom-color: {BLUE};
-    }}
-    div[data-testid="stButton"] > button,
-    div[data-testid="stDownloadButton"] > button {{
-        border-radius: 11px;
-        border: 1px solid rgba(56,189,248,.35);
-        background: linear-gradient(135deg, #0284C7, #2563EB);
-        color: white;
-        font-weight: 700;
-        min-height: 2.7rem;
-        transition: all .2s ease;
-    }}
-    div[data-testid="stButton"] > button:hover,
-    div[data-testid="stDownloadButton"] > button:hover {{
-        border-color: {BLUE};
-        filter: brightness(1.12);
-        transform: translateY(-1px);
-    }}
-    div[data-testid="stTextInput"] input,
-    div[data-testid="stNumberInput"] input {{
-        background: #0D1728;
-        color: {TEXT};
-        border-radius: 10px;
-    }}
-    div[data-baseweb="select"] > div {{
-        background: #0D1728;
-        border-color: {BORDER};
-        border-radius: 10px;
-    }}
-    [data-testid="stDataFrame"] {{
-        border: 1px solid {BORDER};
-        border-radius: 14px;
-        overflow: hidden;
-    }}
-    [data-testid="stAlert"] {{
-        border-radius: 12px;
-    }}
-    .hero {{
-        background: linear-gradient(115deg, rgba(21,43,69,.96), rgba(28,35,66,.88));
-        border: 1px solid rgba(125, 211, 252, .20);
-        border-radius: 22px;
-        padding: 26px 30px;
-        margin-bottom: 1.4rem;
-        box-shadow: 0 18px 50px rgba(0,0,0,.18);
-    }}
-    .eyebrow {{
-        color: {BLUE};
-        font-size: .72rem;
-        font-weight: 800;
-        letter-spacing: .16em;
-        text-transform: uppercase;
-        margin-bottom: .55rem;
-    }}
-    .hero-title {{
-        color: {TEXT};
-        font-size: clamp(1.8rem, 3vw, 2.6rem);
-        line-height: 1.12;
-        font-weight: 800;
-        letter-spacing: -.045em;
-        margin: 0;
-    }}
-    .hero-subtitle {{
-        color: #B7C5D8;
-        font-size: .98rem;
-        margin-top: .7rem;
-        margin-bottom: 0;
-    }}
-    .section-heading {{
-        color: {TEXT};
-        font-size: 1.18rem;
-        font-weight: 800;
-        letter-spacing: -.02em;
-        margin: .5rem 0 .2rem 0;
-    }}
-    .section-note {{
-        color: {MUTED};
-        font-size: .84rem;
-        margin-bottom: 1rem;
-    }}
-    .panel {{
-        background: linear-gradient(145deg, rgba(23,36,58,.92), rgba(18,28,47,.92));
-        border: 1px solid {BORDER};
-        border-radius: 16px;
-        padding: 16px 18px;
-    }}
-    .sidebar-brand {{
-        padding: 4px 4px 18px 4px;
-        border-bottom: 1px solid {BORDER};
-        margin-bottom: 18px;
-    }}
-    .sidebar-brand strong {{
-        color: {TEXT};
-        font-size: 1.12rem;
-        display: block;
-    }}
-    .sidebar-brand span {{
-        color: {MUTED};
-        font-size: .74rem;
-        letter-spacing: .08em;
-    }}
-    .status-dot {{
-        display: inline-block;
-        width: 8px;
-        height: 8px;
-        border-radius: 50%;
-        background: {GREEN};
-        margin-right: 7px;
-    }}
-    .footer {{
-        color: #718096;
-        font-size: .78rem;
-        text-align: center;
-        padding-top: 1.2rem;
-    }}
+    div[data-testid="stButton"] > button:hover, div[data-testid="stDownloadButton"] > button:hover {{ border-color:#7DD3FC; filter:brightness(1.12); transform:translateY(-2px); }}
+    div[data-testid="stTextInput"] input, div[data-testid="stNumberInput"] input {{ background:#0B1729; color:#F8FAFC; border:1px solid rgba(148,163,184,.18); border-radius:11px; }}
+    div[data-baseweb="select"] > div {{ background:#0B1729; border-color:rgba(148,163,184,.2); border-radius:11px; }}
+    [data-testid="stDataFrame"] {{ border:1px solid rgba(148,163,184,.16); border-radius:15px; overflow:hidden; }}
+    [data-testid="stAlert"] {{ border-radius:13px; }}
+    [data-testid="stPlotlyChart"] {{ background:linear-gradient(145deg,rgba(20,34,55,.75),rgba(13,24,41,.65)); border:1px solid rgba(148,163,184,.12); border-radius:17px; padding:7px; margin:5px 0 16px; }}
+    .app-topbar {{ display:flex; justify-content:space-between; align-items:center; gap:14px; padding:10px 2px 18px; margin-bottom:8px; border-bottom:1px solid rgba(148,163,184,.12); }}
+    .brand-lockup {{ display:flex; align-items:center; gap:11px; color:#F8FAFC; font-weight:800; letter-spacing:-.02em; }}
+    .brand-mark {{ display:grid; place-items:center; width:38px; height:38px; border-radius:12px; background:linear-gradient(135deg,#0EA5E9,#6366F1); box-shadow:0 8px 22px rgba(14,165,233,.25); font-size:19px; }}
+    .top-meta {{ color:#91A3BB; font-size:.78rem; letter-spacing:.04em; }}
+    .live-pill {{ display:inline-flex; align-items:center; gap:7px; padding:7px 11px; border:1px solid rgba(52,211,153,.22); background:rgba(16,185,129,.08); color:#6EE7B7; border-radius:999px; font-size:.72rem; font-weight:800; letter-spacing:.06em; }}
+    .live-dot {{ width:7px; height:7px; border-radius:50%; background:#34D399; box-shadow:0 0 12px #34D399; }}
+    .hero {{ position:relative; overflow:hidden; background:linear-gradient(112deg,rgba(13,67,103,.95),rgba(36,42,91,.93) 62%,rgba(69,39,104,.88)); border:1px solid rgba(125,211,252,.23); border-radius:24px; padding:30px 32px; margin:18px 0 23px; box-shadow:0 22px 55px rgba(0,0,0,.23); }}
+    .hero:after {{ content:''; position:absolute; width:260px; height:260px; right:-65px; top:-115px; border:1px solid rgba(255,255,255,.13); border-radius:50%; box-shadow:0 0 0 28px rgba(255,255,255,.025),0 0 0 58px rgba(255,255,255,.02); }}
+    .eyebrow {{ color:#7DD3FC; font-size:.69rem; font-weight:800; letter-spacing:.18em; text-transform:uppercase; margin-bottom:.65rem; }}
+    .hero-title {{ color:#fff; font-family:'Manrope',sans-serif; font-size:clamp(1.9rem,3.4vw,2.8rem); line-height:1.08; font-weight:800; letter-spacing:-.055em; margin:0; }}
+    .hero-subtitle {{ color:#C6D7EA; font-size:.96rem; max-width:760px; margin-top:.8rem; margin-bottom:0; line-height:1.65; }}
+    .section-heading {{ color:#F8FAFC; font-family:'Manrope',sans-serif; font-size:1.16rem; font-weight:800; letter-spacing:-.025em; margin:.65rem 0 .25rem; }}
+    .section-note {{ color:#91A3BB; font-size:.82rem; margin-bottom:1rem; }}
+    .panel {{ background:linear-gradient(145deg,rgba(23,39,63,.94),rgba(15,27,46,.94)); border:1px solid rgba(148,163,184,.15); border-radius:17px; padding:17px 19px; }}
+    .sidebar-brand {{ padding:4px 4px 18px; border-bottom:1px solid rgba(148,163,184,.13); margin-bottom:18px; }}
+    .sidebar-brand strong {{ color:#F8FAFC; font-size:1.08rem; display:block; font-family:'Manrope',sans-serif; }}
+    .sidebar-brand span {{ color:#8295AE; font-size:.68rem; letter-spacing:.13em; }}
+    .status-dot {{ display:inline-block; width:8px; height:8px; border-radius:50%; background:#34D399; margin-right:7px; box-shadow:0 0 10px rgba(52,211,153,.7); }}
+    .footer {{ color:#718096; font-size:.75rem; text-align:center; padding-top:1.6rem; margin-top:2rem; border-top:1px solid rgba(148,163,184,.1); letter-spacing:.04em; }}
+    @media(max-width:700px) {{ .hero {{padding:23px 20px;}} .app-topbar {{align-items:flex-start; flex-direction:column;}} }}
     </style>
     """,
     unsafe_allow_html=True,
@@ -249,13 +130,14 @@ def section_title(title, note=None):
 # =========================================================
 st.markdown(
     """
+    <div class="app-topbar">
+        <div class="brand-lockup"><div class="brand-mark">✦</div><div>FLIPKART <span style="color:#67D5FF">INSIGHTS</span><div class="top-meta">PRODUCT INTELLIGENCE PLATFORM</div></div></div>
+        <div class="live-pill"><span class="live-dot"></span> ANALYTICS WORKSPACE</div>
+    </div>
     <div class="hero">
-        <div class="eyebrow">Business Intelligence · Insights Studio</div>
-        <div class="hero-title">Flipkart Product Analytics</div>
-        <p class="hero-subtitle">
-            Explore product performance, pricing patterns, category trends and seller activity
-            through one interactive workspace.
-        </p>
+        <div class="eyebrow">BUSINESS INTELLIGENCE &nbsp; / &nbsp; INSIGHTS STUDIO</div>
+        <div class="hero-title">Turn product data into<br>smarter decisions.</div>
+        <p class="hero-subtitle">A unified command center to explore product performance, pricing patterns, category trends and seller activity — powered by your MySQL data.</p>
     </div>
     """,
     unsafe_allow_html=True,

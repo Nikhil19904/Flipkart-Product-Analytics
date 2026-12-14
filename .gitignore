@@ -1,23 +1,38 @@
-# Python
+
+# Environment variables
+.env
+
+# Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 
-# Virtual Environment
-.venv/
+# Virtual environment
 venv/
+.venv/
 
-# Jupyter
+# Jupyter Notebook
 .ipynb_checkpoints/
 
-# Credentials
-.env
-.streamlit/secrets.toml
+# IDE settings
+.vscode/
+.idea/
 
-# Temporary Files
-*.log
+# Operating system files
 .DS_Store
 Thumbs.db
 
-# Backup Folder
-gitignore_backup/
+# Temporary files
+*.log
+*.tmp
+
+# Sensitive files
+*.pem
+*.key
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment and credentials
+.env.*
+!.env.example
+*.sql

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 __pycache__/
 *.py[cod]
 venv/
@@ -8,3 +9,43 @@ venv/
 .DS_Store
 Thumbs.db
 *.log
+=======
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+
+# Sensitive files
+*.pem
+*.key
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Environment and credentials
+.env.*
+!.env.example
+*.sql
+>>>>>>> origin/main

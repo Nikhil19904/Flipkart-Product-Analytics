@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 altair==6.4.0
 anyio==4.16.0
 attrs==26.1.0
@@ -34,3 +35,14 @@ urllib3==2.8.0
 uvicorn==0.57.0
 watchdog==7.1.1
 websockets==17.4
+=======
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
+mysql-connector-python
+plotly
+openpyxl
+notebook
+>>>>>>> origin/main

@@ -1,5 +1,9 @@
 # Flipkart Product Analytics
 
+<p align="center">
+  <img src="project-banner.png" width="100%" alt="Flipkart Product Analytics Banner">
+</p>
+
 An end-to-end e-commerce analytics project exploring Flipkart product data to understand product categories, brands, pricing, discounts, seller patterns, and customer ratings.
 
 > **Project status:** In progress
@@ -67,6 +71,7 @@ The objective is to transform raw product data into meaningful analysis and comm
 
 ```text
 Flipkart-Product-Analytics/
+├── project-banner.png
 ├── data/
 │   ├── raw/
 │   │   └── flipkart_other_products.csv

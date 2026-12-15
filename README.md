@@ -1,73 +1,96 @@
 # Flipkart Product Analytics
 
-An end-to-end e-commerce data analytics project focused on exploring Flipkart product data using Python, Pandas, MySQL, SQL, Power BI, and Streamlit.
+An end-to-end e-commerce data analytics project focused on exploring Flipkart product listing data, assessing data quality, and uncovering patterns in pricing, discounts, ratings, brands, and product categories.
+
+> **Project status:** In progress
 
 ## Project Overview
 
-The project aims to analyze product listings, pricing patterns, discounts, customer ratings, brands, and category distribution to generate meaningful business insights.
+This project uses a product dataset containing 20,000+ records to demonstrate a practical data analytics workflow—from data understanding and preparation to SQL-based analysis and interactive reporting.
+
+The goal is to turn raw product data into clear, useful insights that can help explain product assortment, pricing patterns, discount strategies, and customer rating trends.
+
+## Business Questions
+
+The analysis is designed to explore questions such as:
+
+- Which product categories and brands have the largest representation?
+- How do listed prices and discounted prices vary across categories?
+- What discount patterns appear across products?
+- How are customer ratings distributed?
+- Are there noticeable relationships between pricing, discounts, and ratings?
+- What data quality issues should be considered before drawing conclusions?
 
 ## Project Objectives
 
-- Clean and preprocess 20,000+ product records using Python and Pandas.
-- Design and manage a relational database using MySQL 8.0.
-- Perform SQL-based business analysis using aggregate functions, JOINs, subqueries, GROUP BY, and HAVING.
-- Develop interactive dashboards and data visualizations.
-- Identify product pricing, discount, rating, brand, and category trends.
+- Understand the dataset, its columns, and data quality.
+- Clean and prepare the data using Python and Pandas.
+- Store and query structured data using MySQL.
+- Answer business questions using SQL aggregations, joins, subqueries, and window functions where appropriate.
+- Explore patterns and relationships through visual analysis.
+- Present findings through Power BI and a Streamlit application.
 
 ## Technology Stack
 
-- **Programming:** Python, SQL
-- **Data Analysis:** Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn, Power BI, Streamlit
-- **Database:** MySQL 8.0
-- **Tools:** Jupyter Notebook, MySQL Workbench, VS Code, Git, GitHub
+| Area | Tools |
+|---|---|
+| Programming | Python |
+| Data manipulation | Pandas, NumPy |
+| Database | MySQL 8.0 |
+| Querying | SQL |
+| Visualization | Power BI, Matplotlib, Seaborn |
+| Interactive application | Streamlit |
+| Development tools | Jupyter Notebook, Google Colab, VS Code |
+| Version control | Git, GitHub |
 
-## Project Structure
+## Analysis Scope
 
-- `data/` – Raw and processed datasets
-- `notebooks/` – Data cleaning and exploratory analysis
-- `src/` – Reusable Python scripts
-- `sql/` – Database scripts and business analysis queries
-- `database/` – Database design and ER diagrams
-- `streamlit_app/` – Interactive dashboard application
-- `powerbi/` – Power BI project files
-- `reports/` – Business analysis reports and insights
-- `screenshots/` – Dashboard and project visuals
-- `reference_docs/` – Supporting project documents
+### 1. Data Understanding and Preparation
+- Inspect dataset structure, columns, and data types.
+- Identify missing values, duplicates, and inconsistent records.
+- Prepare data for analysis.
 
-## Dashboard Preview
+### 2. Exploratory Data Analysis
+- Product and category distribution.
+- Brand-level product analysis.
+- Listed price and discounted price patterns.
+- Discount percentage distribution.
+- Customer rating distribution.
 
-### Overview
-![Overview Dashboard](screenshots/overview.png)
+### 3. SQL Business Analysis
+- Aggregate analysis using GROUP BY and HAVING.
+- Filtering and sorting business results.
+- JOINs and subqueries.
+- Common Table Expressions and window functions, where relevant.
 
-### Categories Analysis
-![Categories Dashboard](screenshots/categories.png)
+### 4. Reporting and Visualization
+- Build visual summaries of key analysis areas.
+- Develop a Power BI dashboard.
+- Create an interactive Streamlit interface.
+- Document findings and limitations.
 
-### Products Analysis
-![Products Dashboard](screenshots/products.png)
+## Repository Contents
 
-### Sellers Analysis
-![Sellers Dashboard](screenshots/sellers.png)
+The repository is being developed to include the dataset and supporting files for analysis, SQL, dashboards, application code, and project documentation. Contents will be updated as each project phase is completed.
 
-## Key Analysis Areas
+## Current Progress
 
-1. Product listing analysis
-2. Category and subcategory distribution
-3. Brand-wise product analysis
-4. Retail and discounted price analysis
-5. Discount percentage analysis
-6. Customer rating analysis
-7. Data quality assessment
+The project is being developed incrementally. Data understanding and the end-to-end analysis workflow are being organized, with data preparation, SQL analysis, dashboard development, and reporting forming the planned project stages.
 
-## Project Status
+## Future Improvements
 
-
-Currently in progress. SQL analysis, database design, Power BI assets, and Streamlit dashboard development are being completed incrementally.
+- Add validated business findings and key metrics.
+- Include final Power BI and Streamlit screenshots.
+- Document the database schema and important SQL queries.
+- Add setup instructions so the project can be reproduced locally.
 
 ## Author
 
 **Nikhil Suryavanshi**
 
-- GitHub: [Nikhil19904](https://github.com/Nikhil19904)
-- LinkedIn: Add your LinkedIn profile URL
-- Email: nikhilchohan2004@gmail.com
+- [GitHub](https://github.com/Nikhil19904)
+- [LinkedIn](https://www.linkedin.com/in/nikhil19904/)
+
+---
+
+*Exploring data. Finding patterns. Communicating insights.*

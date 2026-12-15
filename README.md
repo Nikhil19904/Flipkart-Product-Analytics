@@ -1,34 +1,54 @@
 # Flipkart Product Analytics
 
-An end-to-end e-commerce data analytics project focused on exploring Flipkart product listing data, assessing data quality, and uncovering patterns in pricing, discounts, ratings, brands, and product categories.
+An end-to-end e-commerce analytics project exploring Flipkart product data to understand product categories, brands, pricing, discounts, seller patterns, and customer ratings.
 
 > **Project status:** In progress
 
 ## Project Overview
 
-This project uses a product dataset containing 20,000+ records to demonstrate a practical data analytics workflow—from data understanding and preparation to SQL-based analysis and interactive reporting.
+This project demonstrates a practical data analytics workflow using a Flipkart product dataset containing 20,000+ records. It brings together data preparation, exploratory analysis, MySQL, Power BI, and an interactive Streamlit application.
 
-The goal is to turn raw product data into clear, useful insights that can help explain product assortment, pricing patterns, discount strategies, and customer rating trends.
+The objective is to transform raw product data into meaningful analysis and communicate the results through dashboards and an interactive application.
+
+## Dashboard Preview
+
+### Power BI Dashboard
+
+| Overview | Products |
+|---|---|
+| ![Power BI Overview](screenshots/overview.png) | ![Product Analysis](screenshots/products.png) |
+
+| Category Analysis | Seller Analysis |
+|---|---|
+| ![Category Analysis](screenshots/category.png) | ![Seller Analysis](screenshots/seller.png) |
+
+### Streamlit Application
+
+| Application Overview | Category Analysis |
+|---|---|
+| ![Streamlit Overview](Flipkart_Streamlit/screenshots/overview.png) | ![Streamlit Categories](Flipkart_Streamlit/screenshots/categories.png) |
+
+| Product Analysis | Seller Analysis |
+|---|---|
+| ![Streamlit Products](Flipkart_Streamlit/screenshots/products.png) | ![Streamlit Sellers](Flipkart_Streamlit/screenshots/sellers.png) |
 
 ## Business Questions
 
-The analysis is designed to explore questions such as:
-
 - Which product categories and brands have the largest representation?
-- How do listed prices and discounted prices vary across categories?
+- How do listed and discounted prices vary across categories?
 - What discount patterns appear across products?
 - How are customer ratings distributed?
-- Are there noticeable relationships between pricing, discounts, and ratings?
-- What data quality issues should be considered before drawing conclusions?
+- Which sellers have the largest product representation?
+- What data quality issues should be considered before interpreting the results?
 
 ## Project Objectives
 
-- Understand the dataset, its columns, and data quality.
-- Clean and prepare the data using Python and Pandas.
+- Understand the dataset structure and assess data quality.
+- Prepare product data for analysis.
 - Store and query structured data using MySQL.
-- Answer business questions using SQL aggregations, joins, subqueries, and window functions where appropriate.
-- Explore patterns and relationships through visual analysis.
-- Present findings through Power BI and a Streamlit application.
+- Explore business questions using SQL and Python.
+- Build visual summaries in Power BI.
+- Provide an interactive way to explore analysis through Streamlit.
 
 ## Technology Stack
 
@@ -40,49 +60,72 @@ The analysis is designed to explore questions such as:
 | Querying | SQL |
 | Visualization | Power BI, Matplotlib, Seaborn |
 | Interactive application | Streamlit |
-| Development tools | Jupyter Notebook, Google Colab, VS Code |
+| Development | Jupyter Notebook, Google Colab, VS Code |
 | Version control | Git, GitHub |
+
+## Repository Structure
+
+```text
+Flipkart-Product-Analytics/
+├── data/
+│   ├── raw/
+│   │   └── flipkart_other_products.csv
+│   └── processed/
+│       └── flipkart_products_cleaned.xlsx
+├── database/
+│   ├── flipkart_ER_Diagram.png
+│   └── flipkart_database_design.mwb
+├── notebooks/
+│   └── 01_Flipkart_Analysis.ipynb
+├── powerbi/
+│   └── flipkart_product_analytics.pbix
+├── screenshots/
+│   ├── overview.png
+│   ├── products.png
+│   ├── category.png
+│   └── seller.png
+├── Flipkart_Streamlit/
+│   ├── app.py
+│   ├── requirements.txt
+│   ├── utils/
+│   │   └── db_connection.py
+│   └── screenshots/
+├── .env.example
+├── .gitignore
+├── requirements.txt
+└── README.md
+```
 
 ## Analysis Scope
 
-### 1. Data Understanding and Preparation
-- Inspect dataset structure, columns, and data types.
-- Identify missing values, duplicates, and inconsistent records.
-- Prepare data for analysis.
+1. **Data understanding and preparation** — inspect columns, data types, missing values, duplicates, and prepare the dataset.
+2. **Exploratory data analysis** — explore category, brand, price, discount, rating, and seller patterns.
+3. **SQL analysis** — answer business questions using filtering, aggregation, joins, subqueries, CTEs, and window functions where relevant.
+4. **Reporting and application** — present analysis through Power BI and Streamlit.
 
-### 2. Exploratory Data Analysis
-- Product and category distribution.
-- Brand-level product analysis.
-- Listed price and discounted price patterns.
-- Discount percentage distribution.
-- Customer rating distribution.
+## Running the Streamlit Application
 
-### 3. SQL Business Analysis
-- Aggregate analysis using GROUP BY and HAVING.
-- Filtering and sorting business results.
-- JOINs and subqueries.
-- Common Table Expressions and window functions, where relevant.
+1. Clone this repository.
+2. Install the dependencies listed in `Flipkart_Streamlit/requirements.txt`.
+3. Configure the required database settings using the example environment file.
+4. Run the application from the project directory:
 
-### 4. Reporting and Visualization
-- Build visual summaries of key analysis areas.
-- Develop a Power BI dashboard.
-- Create an interactive Streamlit interface.
-- Document findings and limitations.
+```bash
+streamlit run Flipkart_Streamlit/app.py
+```
 
-## Repository Contents
-
-The repository is being developed to include the dataset and supporting files for analysis, SQL, dashboards, application code, and project documentation. Contents will be updated as each project phase is completed.
+Make sure your MySQL database is configured and accessible before launching the application.
 
 ## Current Progress
 
-The project is being developed incrementally. Data understanding and the end-to-end analysis workflow are being organized, with data preparation, SQL analysis, dashboard development, and reporting forming the planned project stages.
+The repository includes the raw and processed data files, analysis notebook, database design assets, Power BI report, Streamlit application, and dashboard screenshots. Analysis and documentation are continuing to be refined.
 
 ## Future Improvements
 
-- Add validated business findings and key metrics.
-- Include final Power BI and Streamlit screenshots.
-- Document the database schema and important SQL queries.
-- Add setup instructions so the project can be reproduced locally.
+- Document validated business findings and key metrics.
+- Add detailed SQL scripts and reproducible setup instructions.
+- Refine dashboard explanations and project documentation.
+- Continue improving the Streamlit application.
 
 ## Author
 

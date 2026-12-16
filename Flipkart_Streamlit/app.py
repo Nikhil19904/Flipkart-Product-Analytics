@@ -72,7 +72,7 @@ st.markdown(
 
     .block-container {{
         max-width: 1540px;
-        padding-top: 1.5rem;
+        padding-top: 2.9rem;
         padding-bottom: 3rem;
     }}
 

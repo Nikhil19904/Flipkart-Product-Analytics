@@ -17,7 +17,7 @@ st.set_page_config(
 # DESIGN SYSTEM
 # =========================================================
 
-BG = "#0A0F1E"
+BG = "black"
 PANEL = "#111B30"
 PANEL_2 = "#17243D"
 BORDER = "rgba(148, 163, 184, 0.14)"

@@ -16,6 +16,12 @@ The objective is to transform raw product data into meaningful analysis and comm
 
 ## Dashboard Preview
 
+### Latest Flipkart Product Analytics Dashboard
+
+<p align="center">
+  <img src="screenshots/latest-dashboard-preview.webp" width="100%" alt="Latest Flipkart Product Analytics Dashboard">
+</p>
+
 ### Power BI Dashboard
 
 | Overview | Products |
@@ -85,6 +91,7 @@ Flipkart-Product-Analytics/
 ├── powerbi/
 │   └── flipkart_product_analytics.pbix
 ├── screenshots/
+│   ├── latest-dashboard-preview.webp
 │   ├── overview.png
 │   ├── products.png
 │   ├── category.png

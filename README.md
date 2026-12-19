@@ -16,21 +16,9 @@ The objective is to transform raw product data into meaningful analysis and comm
 
 ## Dashboard Preview
 
-### Latest Flipkart Product Analytics Dashboard
-
 <p align="center">
-  <img src="screenshots/latest-dashboard-preview.webp" width="100%" alt="Latest Flipkart Product Analytics Dashboard">
+  <img src="screenshots/latest-dashboard-preview.webp" width="100%" alt="Flipkart Product Analytics Dashboard">
 </p>
-
-### Power BI Dashboard
-
-| Overview | Products |
-|---|---|
-| ![Power BI Overview](screenshots/overview.png) | ![Product Analysis](screenshots/products.png) |
-
-| Category Analysis | Seller Analysis |
-|---|---|
-| ![Category Analysis](screenshots/category.png) | ![Seller Analysis](screenshots/seller.png) |
 
 ### Streamlit Application
 
@@ -92,10 +80,8 @@ Flipkart-Product-Analytics/
 │   └── flipkart_product_analytics.pbix
 ├── screenshots/
 │   ├── latest-dashboard-preview.webp
-│   ├── overview.png
-│   ├── products.png
-│   ├── category.png
-│   └── seller.png
+│   ├── Screenshot (1211).png
+│   └── Screenshot (1212).png
 ├── Flipkart_Streamlit/
 │   ├── app.py
 │   ├── requirements.txt
